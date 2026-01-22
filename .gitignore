@@ -1,0 +1,9 @@
+# Fichiers de cache Neovim
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Dossiers de plugins (gérés par lazy.nvim)
+lazy-lock.json
+
